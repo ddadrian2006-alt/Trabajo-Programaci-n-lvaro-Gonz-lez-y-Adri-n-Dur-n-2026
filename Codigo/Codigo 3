@@ -1,0 +1,30 @@
+# Ejemplo del codigo 3:
+
+
+## Copia del codigo de Gemini: 
+
+// Ejemplo propio (13 líneas)
+class Cuenta {
+    String titular;
+    double saldo;
+    Cuenta(String titular, double saldo) {
+        this.titular = titular;
+        this.saldo = saldo;
+    }
+}
+// En main: Cuenta c = new Cuenta("Ana", 120.0);
+
+// Error típico: olvidar 'this.' cuando el parámetro se llama igual que el atributo
+// titular = titular; // Asigna el parámetro a sí mismo; 'this.titular' queda null
+
+
+
+# Explicación del codigo:
+
+
+1. La clase Cuenta tiene dos atributos (titular y saldo) y un constructor que recibe esos dos parametros
+
+2. El constructor usa this para asignar los valores recibidos a los atributos del objeto que se está creando 
+
+3. En el main, se crea un objeto c con new Cuenta("Ana", 120.0), inicializando así su titular en "Ana" y su saldo en 120.0.
+
