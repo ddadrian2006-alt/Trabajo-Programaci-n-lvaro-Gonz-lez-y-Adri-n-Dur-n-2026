@@ -1,0 +1,26 @@
+## Ejemplo 2 del Codigo
+
+
+
+
+# Copia de la IA:
+
+// Ejemplo propio 
+public static void intentarSumar(int n, String texto) {
+    n = n + 10;
+    texto = texto + " extra";
+}
+public static void main(String[] args) {
+    int num = 5;
+    String msg = "base";
+    intentarSumar(num, msg);
+    System.out.println(num + " - " + msg);
+}
+
+// Error típico: creer que reasignar un String dentro del método cambia el original
+
+## Mi explicación del codigo: 
+
+1. La función intentarSumar toma dos parámetros: n (un número entero) y texto (una cadena de texto).
+2. Modifica n y texto dentro de la función, pero como Java usa paso por valor, los cambios se quedan en copias locales y no devuelven nada
+3. En el main, se llama intentarSumar con 5 y "base", y al imprimir num y msg después se ve que siguen valiendo 5 y "base"
