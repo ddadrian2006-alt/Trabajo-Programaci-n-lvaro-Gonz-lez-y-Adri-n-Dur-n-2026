@@ -1,6 +1,7 @@
  ## Introducción
  
-    Hola, somos Adrián y Álvaro, y vamos a presentar los arrays, desde donde que son hasta sus funciones, los elementos que podemos encontrar en ellos
+Hola, somos Adrián y Álvaro, y vamos a presentar los arrays, desde donde que son hasta sus funciones, los elementos que podemos encontrar en ellos
+
 
 
 ## NOTA: ¿Por qué hay dos cuentas de Github de Adrián?
@@ -11,8 +12,12 @@
 
 ### 1. El vídeo 
 
-- Link: 
+- Link de youtube: 
 
 ### 2. La actividad para la clase (5 minutos)
 
 - Para ello hemos recolectado 3 ejemplos de ello.
+
+En Github hemos seguido teniendo problemas con la vinculación, y por algún extraño motivo, tengo que iniciar sesión después de usarlo en el visual del pc de clase, en el historial del Github podemos ver una carpeta llamada "pdf-documento..." con un  archivo vacio llamado pdf, la idea es permanecerlo sin nada para así cuando añadamos mi compañero y yo el pdf, salga actualizado, al no ser una estar en la nube, no se acctualizara cad amodificación, por eso lo añadiremos al final (repito que es para mantenerlo lo más actualizado posible), creo que se ha entendido pero no estoy seguro
+
+
