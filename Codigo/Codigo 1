@@ -1,0 +1,26 @@
+## EJEMPLO 1 DE CÓDIGO
+
+
+// Aqui vemos un ejemplo pedido de la ia, el cual funciona de la siguiente manera: 
+
+
+## El copiado empieza aquí:
+
+// Ejemplo propio (10 líneas)
+public static double calcularDescuento(double precio, double porc) {
+    return precio - (precio * porc / 100);
+}
+public static void main(String[] args) {
+    double finalPrecio = calcularDescuento(80.0, 25.0);
+    System.out.println("Total: " + finalPrecio);
+}
+
+// Error típico: olvidar guardar/usar el return de una función
+// calcularDescuento(80.0, 25.0); // No modifica ninguna variable ni imprime nada
+
+## Aquí tenemos una explicación más detallada de lo que hace el código:
+
+
+1. La función `calcularDescuento` toma dos parámetros: `precio` y `porc` (porcentaje de descuento).
+2. Calcula el precio final aplicando el descuento y devuelve el resultado.
+3. En el `main`, se llama a la función con un precio de 80.0 y un descuento del 25%, y se imprime el precio final.  
