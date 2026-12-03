@@ -18,6 +18,8 @@ Hola, somos Adrián y Álvaro, y vamos a presentar los arrays, desde donde que s
 
 - Para ello hemos recolectado 3 ejemplos de ello.
 
+- Link de la presentación : https://www.canva.com/design/DAHcpzM44mY/Im5KZa9qogmhO2iwQEzdNg/edit 
+
 En Github hemos seguido teniendo problemas con la vinculación, y por algún extraño motivo, tengo que iniciar sesión después de usarlo en el visual del pc de clase, en el historial del Github podemos ver una carpeta llamada "pdf-documento..." con un  archivo vacio llamado pdf, la idea es permanecerlo sin nada para así cuando añadamos mi compañero y yo el pdf, salga actualizado, al no ser una estar en la nube, no se actualizará cada modificación, por eso lo añadiremos al final (repito que es para mantenerlo lo más actualizado posible), creo que se ha entendido (pero no estoy seguro)
 
 
