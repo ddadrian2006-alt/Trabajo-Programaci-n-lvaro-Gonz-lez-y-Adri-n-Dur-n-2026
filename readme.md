@@ -12,7 +12,8 @@ Hola, somos Adrián y Álvaro, y vamos a presentar los arrays, desde donde que s
 
 ### 1. El vídeo 
 
-- Link de youtube: 
+- Link de youtube: https://youtu.be/ktEoWUvMOvA 
+
 
 ### 2. La actividad para la clase (5 minutos) PRESENTACIÓN NOTA IMPORTANTE
 
